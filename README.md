@@ -1,3 +1,4 @@
+
 # Expense Tracker
 
 A simple application to record, categorize, and track daily income and expenses.
